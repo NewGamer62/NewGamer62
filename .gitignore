@@ -1,0 +1,10 @@
+# Environments & Secrets
+.env
+*.env
+.env.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
