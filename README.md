@@ -20,7 +20,7 @@
   <a href="https://newgamer62.github.io/portfolio/" target="_blank">
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="https://discordapp.com/users/newgamer62" target="_blank">
+  <a href="https://discord.com/users/627354816129138699" target="_blank">
     <img alt="Discord" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
 </p>
