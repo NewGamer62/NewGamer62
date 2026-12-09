@@ -17,7 +17,7 @@
   <a href="https://www.linkedin.com/in/noa-gaillard-a7484132b/" target="_blank">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://ecv.jrcan.dev/noagaillard/" target="_blank">
+  <a href="https://newgamer62.github.io/portfolio/" target="_blank">
     <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://discordapp.com/users/newgamer62" target="_blank">
@@ -79,6 +79,7 @@
     <td><strong>DevOps & Outils</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Docker_&_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
       <img src="https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white" alt="Typst" />
       <img src="https://img.shields.io/badge/Linux_&_Bash-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
@@ -91,7 +92,7 @@
 
 ### Projets Sélectionnés
 
-#### 1. [PixelHub](https://github.com/NewGamer62/pixelHub) - Architecture Polyglotte Multi-Bases & Gaming API
+#### 1. [PixelHub](https://github.com/NewGamer62/pixelhub-multi-database) - Architecture Polyglotte Multi-Bases & Gaming API
 > Architecture multi-bases orchestrant 4 moteurs sous **.NET 10 (C# 13)** et Docker Compose.  
 - **PostgreSQL** : Modèle relationnel pour les comptes, authentification et transactions financières.
 - **MongoDB** : Catalogue polymorphe avec indexation avancée (`explain`) et agrégations (`$group`).
