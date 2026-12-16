@@ -106,13 +106,13 @@
 - **Intégration CI/CD :** Score global sur 100 avec grade (A+ à F), commandes de remédiation directes et code de sortie strict pour quality gates.
 - `Stack :` `Go (Golang)` • `Git Plumbing/Porcelain` • `DevOps` • `Sécurité Statique` • `CLI Tooling`
 
-#### 3. [NaturSQL](https://github.com/ChtiAxel/appli_intelligente) - Assistant IA Text-to-SQL Sécurisé & Souverain
+#### 3. [NaturSQL](https://github.com/NewGamer62/natursql-ai-database) - Assistant IA Text-to-SQL Sécurisé & Souverain
 > Traduction de requêtes en langage naturel vers du SQL pour interroger une base relationnelle MariaDB sans fuite de données.  
-- **Exécution locale :** Traitement en local strict via **Ollama**, sans dépendance cloud tierce.
-- **Sécurité et sandbox :** Analyseur syntaxique anti-injection, limitation automatique (`LIMIT 50`), compte lecture seule et timeout de 3s.
-- **Conformité RGPD :** Consentement en base, export de données Art. 20 (JSON) et registre des traitements Art. 30.
-- `Rôle :` Co-concepteur principal, architecture sécurité/RGPD, suite de 203 tests unitaires et adversariaux.  
-- `Liens :` [Documentation en ligne](https://chtiaxel.github.io/appli_intelligente/) | [Dépôt GitHub](https://github.com/ChtiAxel/appli_intelligente)
+- **Exécution locale & déterministe :** Traitement en local strict via **Ollama** (`temperature: 0`, `seed` fixe, double génération SQL + arbitrage et cache de requêtes validées), sans dépendance cloud tierce.
+- **Sécurité et sandbox :** Compte MariaDB dédié en lecture seule (`natursql_readonly`), validation stricte des tables (`ALLOWED_TABLES`), masquage des erreurs internes, `LIMIT 50` forcé et timeout de 3s.
+- **Conformité RGPD & UX :** Consentement en base, export Art. 20 (JSON), registre Art. 30, persistance de session signée (HMAC) et export CSV.
+- `Rôle :` Co-concepteur principal & mainteneur (architecture sécurité/RGPD, CI GitHub Actions, 440+ tests unitaires, adversariaux et E2E).  
+- `Liens :` [Documentation en ligne](https://newgamer62.github.io/natursql-ai-database/) | [Dépôt GitHub](https://github.com/NewGamer62/natursql-ai-database)
 
 #### 4. [Noa-Cockpit-MCP](https://github.com/NewGamer62/noa-cockpit-mcp) - Serveur Model Context Protocol Modulaire
 > Serveur d'outillage local implémentant le standard ouvert **Model Context Protocol (MCP)** en transport `stdio`, reliant les agents IA au système et à la base de connaissances Obsidian.  
