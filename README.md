@@ -114,7 +114,7 @@
 - `Rôle :` Co-concepteur principal & mainteneur (architecture sécurité/RGPD, CI GitHub Actions, 440+ tests unitaires, adversariaux et E2E).  
 - `Liens :` [Documentation en ligne](https://newgamer62.github.io/natursql-ai-database/) | [Dépôt GitHub](https://github.com/NewGamer62/natursql-ai-database)
 
-#### 4. [Noa-Cockpit-MCP](https://github.com/NewGamer62/noa-cockpit-mcp) - Serveur Model Context Protocol Modulaire
+#### 4. [devctl-mcp](https://github.com/NewGamer62/devctl-mcp) - Serveur Model Context Protocol Modulaire
 > Serveur d'outillage local implémentant le standard ouvert **Model Context Protocol (MCP)** en transport `stdio`, reliant les agents IA au système et à la base de connaissances Obsidian.  
 - **11 outils typés Zod :** Gestion sandboxée des notes Obsidian, inspection et arrêt sécurisé de processus Windows bloquant des ports, audit Git via Repo-Doctor et filtres anti-fuite de données personnelles.
 - **Architecture :** Validation stricte des entrées, séparation des flux JSON-RPC (`stdout`) et des logs (`stderr`), communication IPC sans latence réseau.
